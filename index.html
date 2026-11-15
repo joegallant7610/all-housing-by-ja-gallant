@@ -1,0 +1,605 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>All Housing by J.A. Gallant | Mobile Home Restorations & Improvements</title>
+
+<meta name="description" content="All Housing by J.A. Gallant provides mobile home restorations, aluminum carports, screen rooms, additions, windows, doors, siding and rescreening in Southwest Florida. Call for an estimate.">
+
+<meta name="keywords" content="mobile home restoration, aluminum carports, screen rooms, window rooms, mobile home additions, windows, doors, siding, screen repair, rescreening, Ellenton, Parrish, Bradenton, Sarasota, Florida">
+
+<meta name="theme-color" content="#10243a">
+
+<style>
+:root {
+  --navy: #10243a;
+  --blue: #078bd2;
+  --lightblue: #40baff;
+  --silver: #d9e0e7;
+  --white: #ffffff;
+  --dark: #080e17;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f7fa;
+  color: #202b38;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  background: var(--dark);
+  border-bottom: 4px solid var(--blue);
+  padding: 12px 5%;
+}
+
+.logo {
+  display: block;
+  max-width: 850px;
+  width: 100%;
+  margin: auto;
+}
+
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+nav {
+  background: var(--navy);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px 24px;
+  padding: 16px 10px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid var(--blue);
+}
+
+nav a {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 5px;
+}
+
+nav a:hover {
+  color: var(--lightblue);
+}
+
+.hero {
+  background: linear-gradient(
+    135deg,
+    #071321,
+    #123c60,
+    #071321
+  );
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.hero h1 {
+  font-size: clamp(30px, 5vw, 52px);
+  line-height: 1.2;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: var(--lightblue);
+}
+
+.hero p {
+  max-width: 760px;
+  margin: 0 auto 28px;
+  font-size: 18px;
+  color: #e2edf6;
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  margin: 6px;
+  transition: .2s;
+}
+
+.button-blue {
+  background: var(--blue);
+  color: white;
+}
+
+.button-outline {
+  border: 2px solid white;
+  color: white;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  opacity: .9;
+}
+
+section {
+  padding: 65px 6%;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 32px;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 35px;
+  color: #5b6875;
+}
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.service-card {
+  background: white;
+  border-radius: 10px;
+  padding: 28px 22px;
+  border-bottom: 4px solid var(--blue);
+  box-shadow: 0 5px 18px rgba(0,0,0,.07);
+}
+
+.service-card h3 {
+  color: var(--navy);
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: #5b6875;
+  font-size: 15px;
+}
+
+.service-icon {
+  font-size: 35px;
+  margin-bottom: 12px;
+}
+
+.about {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.about h2 {
+  color: var(--lightblue);
+}
+
+.about p {
+  max-width: 850px;
+  margin: 20px auto;
+  color: #e2edf6;
+}
+
+.gallery {
+  background: #eaf0f5;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.gallery-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px rgba(0,0,0,.08);
+}
+
+.gallery-card img {
+  display: block;
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.gallery-card h3 {
+  padding: 16px;
+  color: var(--navy);
+  font-size: 17px;
+}
+
+.areas {
+  text-align: center;
+  background: white;
+}
+
+.area-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.area-list span {
+  background: #e8f4fc;
+  color: var(--navy);
+  padding: 10px 17px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.contact {
+  background: linear-gradient(135deg, #10243a, #071321);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  color: var(--lightblue);
+}
+
+.contact p {
+  margin: 15px auto;
+  max-width: 650px;
+}
+
+.contact-details {
+  margin: 25px auto;
+  font-size: 18px;
+}
+
+.contact-details a {
+  color: white;
+}
+
+footer {
+  background: #050a11;
+  color: #aebbc8;
+  padding: 28px 15px;
+  text-align: center;
+  font-size: 13px;
+}
+
+footer strong {
+  color: white;
+}
+
+@media(max-width:600px) {
+  nav {
+    gap: 5px 12px;
+  }
+
+  nav a {
+    font-size: 12px;
+  }
+
+  .hero {
+    padding: 55px 18px;
+  }
+
+  section {
+    padding: 48px 18px;
+  }
+
+  .section-title {
+    font-size: 27px;
+  }
+
+  .gallery-card img {
+    height: 220px;
+  }
+}
+</style>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "All Housing by J.A. Gallant",
+  "telephone": "+1-941-336-1836",
+  "email": "clearviewscreensllc@gmail.com",
+  "areaServed": [
+    "Ellenton, Florida",
+    "Parrish, Florida",
+    "Palmetto, Florida",
+    "Bradenton, Florida",
+    "Lakewood Ranch, Florida",
+    "Sarasota, Florida",
+    "Venice, Florida",
+    "North Port, Florida",
+    "Port Charlotte, Florida",
+    "Punta Gorda, Florida"
+  ],
+  "description": "Mobile home restorations, aluminum carports, screen rooms, additions, windows, doors, siding and screen services."
+}
+</script>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home">
+    <img src="1861.png"
+         alt="All Housing by J.A. Gallant company logo">
+  </a>
+</header>
+
+<nav>
+  <a href="#home">HOME</a>
+  <a href="#services">SERVICES</a>
+  <a href="#about">ABOUT US</a>
+  <a href="#gallery">OUR WORK</a>
+  <a href="#areas">SERVICE AREAS</a>
+  <a href="#contact">CONTACT</a>
+</nav>
+
+<main>
+
+<section class="hero" id="home">
+  <h1>
+    Your Home.<br>
+    <span>Our Craftsmanship.</span>
+  </h1>
+
+  <p>
+    From complete mobile home restorations to custom
+    aluminum carports, screen rooms, additions and
+    exterior improvements, we help bring your home
+    back to life.
+  </p>
+
+  <a class="button button-blue"
+     href="tel:9413361836">
+     CALL FOR AN ESTIMATE
+  </a>
+
+  <a class="button button-outline"
+     href="#contact">
+     CONTACT US
+  </a>
+</section>
+
+<section id="services">
+  <h2 class="section-title">OUR SERVICES</h2>
+
+  <p class="section-intro">
+    One company for your home restoration,
+    exterior improvements and aluminum construction needs.
+  </p>
+
+  <div class="services">
+
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Mobile Home Restorations</h3>
+      <p>
+        Interior and exterior renovations,
+        repairs, remodeling and property improvements.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🏗️</div>
+      <h3>Aluminum Carports</h3>
+      <p>
+        Custom aluminum carports, covered patios,
+        structural framing and aluminum roofing.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🌴</div>
+      <h3>Screen Rooms & Window Rooms</h3>
+      <p>
+        New screen enclosures, window rooms,
+        screen walls and outdoor living spaces.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🔨</div>
+      <h3>Home Additions</h3>
+      <p>
+        Additional living space, exterior additions
+        and custom home improvement projects.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🪟</div>
+      <h3>Windows, Doors & Siding</h3>
+      <p>
+        Window and door replacements, siding repairs,
+        exterior upgrades and installations.
+      </p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">🛠️</div>
+      <h3>Screening & Rescreening</h3>
+      <p>
+        Pool cage rescreening, lanai screening,
+        screen repairs, no-see-um screen and
+        upgraded screen materials.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2 class="section-title">ABOUT ALL HOUSING</h2>
+
+  <p>
+    All Housing by J.A. Gallant is focused on quality
+    workmanship, dependable service and practical
+    home improvement solutions.
+  </p>
+
+  <p>
+    Whether you need a complete mobile home restoration,
+    a new aluminum carport, a screened outdoor space
+    or smaller exterior repairs, we take pride in
+    delivering work that improves your property.
+  </p>
+
+  <p>
+    From the foundation of a project to the finishing
+    details, we're here to help make your vision a reality.
+  </p>
+</section>
+
+<section class="gallery" id="gallery">
+  <h2 class="section-title">OUR RECENT WORK</h2>
+
+  <p class="section-intro">
+    A look at some of our completed projects and
+    craftsmanship.
+  </p>
+
+  <div class="gallery-grid">
+
+    <div class="gallery-card">
+      <img src="1520.jpg"
+           alt="Mobile home exterior and porch project"
+           loading="lazy">
+      <h3>Mobile Home Exterior Improvements</h3>
+    </div>
+
+    <div class="gallery-card">
+      <img src="1699.jpg"
+           alt="Aluminum carport framing project"
+           loading="lazy">
+      <h3>Aluminum Carport Construction</h3>
+    </div>
+
+    <div class="gallery-card">
+      <img src="1629.jpg"
+           alt="Aluminum carport installation"
+           loading="lazy">
+      <h3>Custom Aluminum Structures</h3>
+    </div>
+
+    <div class="gallery-card">
+      <img src="1631.jpg"
+           alt="Screen room enclosure installation"
+           loading="lazy">
+      <h3>Screen Room Installation</h3>
+    </div>
+
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <h2 class="section-title">OUR SERVICE AREA</h2>
+
+  <p class="section-intro">
+    Proudly serving homeowners throughout
+    Southwest Florida.
+  </p>
+
+  <div class="area-list">
+    <span>Ellenton</span>
+    <span>Parrish</span>
+    <span>Palmetto</span>
+    <span>Bradenton</span>
+    <span>Lakewood Ranch</span>
+    <span>Sarasota</span>
+    <span>Venice</span>
+    <span>Nokomis</span>
+    <span>North Port</span>
+    <span>Port Charlotte</span>
+    <span>Punta Gorda</span>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <h2 class="section-title">LET'S TALK ABOUT YOUR PROJECT</h2>
+
+  <p>
+    Ready to improve your home?
+    Contact All Housing by J.A. Gallant today
+    to discuss your project and request an estimate.
+  </p>
+
+  <div class="contact-details">
+    <p>
+      <strong>Phone:</strong><br>
+      <a href="tel:9413361836">(941) 336-1836</a>
+    </p>
+
+    <p>
+      <strong>Email:</strong><br>
+      <a href="mailto:clearviewscreensllc@gmail.com">
+        clearviewscreensllc@gmail.com
+      </a>
+    </p>
+
+    <p>
+      <strong>Serving:</strong><br>
+      Southwest Florida
+    </p>
+  </div>
+
+  <a class="button button-blue"
+     href="tel:9413361836">
+     CALL NOW
+  </a>
+
+  <a class="button button-outline"
+     href="mailto:clearviewscreensllc@gmail.com?subject=Estimate%20Request">
+     REQUEST AN ESTIMATE
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <strong>ALL HOUSING by J.A. GALLANT</strong>
+  <p>Mobile Home Restorations & Improvements</p>
+  <p>
+    © <span id="year"></span> All Housing by J.A. Gallant.
+    All Rights Reserved.
+  </p>
+</footer>
+
+<script>
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+  </html>
+  
